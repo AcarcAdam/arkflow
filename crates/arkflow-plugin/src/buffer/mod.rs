@@ -11,11 +11,12 @@
  *    See the License for the specific language governing permissions and
  *    limitations under the License.
  */
-
+mod join;
 pub mod memory;
 pub mod session_window;
 pub mod sliding_window;
 pub mod tumbling_window;
+pub(crate) mod window;
 
 use arkflow_core::Error;
 
